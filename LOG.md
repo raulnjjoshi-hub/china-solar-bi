@@ -65,4 +65,15 @@ and screenshots so the two can be cross-referenced.
   with open sources (Developments Today, SolarPower Europe). The unsupported claim "capacity is double demand" was dropped.
 - **Effect:** one story across the Word file, workbook and board; every PESTLE and Diamond row now has a sourced fact.
 
-## Stage 5: User test and revision (planned 27.11)
+## Stage 5: User test and revision (28-29.11.2026)
+- **Test:** two testers, six tasks each (User test sheet). Tester 1: 4 fully done, 2 partly. Tester 2: all 6 done,
+  but said changing the assumptions could be unclear to a new user.
+- **Issues:** the tester's own Ember download gave 1,227 kt for Sep 2026 vs 1,214.7 kt on the board; the unit kt was
+  explained only on the Evidence tab; "China customs" in the header was unclear (the customs site shows values only);
+  the Base scenario line looked black, like the actual data.
+- **Changes:** difference traced to wafers (board = panels + cells; the tester's panels + cells match to 0.1 kt).
+  Unit line under the Overview KPIs; header explains that Ember compiles China customs weight and value; Base scenario
+  colour changed from dark slate to blue. Step-by-step "Try a different future" box added above the scenario cards.
+- **Verification:** independent download recorded as Data check DC7 (OK); page re-rendered at 1440/768 px, no errors.
+- **Effect:** clearer units, sources and scenario lines; one more independent data check.
+- **Screenshots:** docs/screenshots/v4-*.

@@ -1,6 +1,6 @@
 window.BOARD = {
  "meta": {
-  "built": "2026-11-27 15:25",
+  "built": "2026-11-29 19:12",
   "demo": false,
   "snapshot": "2026-11-26",
   "horizon": 14
@@ -13,7 +13,7 @@ window.BOARD = {
    "Intended user": "Company C: a privately owned Chinese solar panel manufacturer that sells only in China, to Chinese companies and private individuals (management team)",
    "Decision": "How to meet growing demand while preparing for sudden changes: how much capacity to run, and whether to expand into export markets",
    "Key question": "Will demand for Chinese solar panels keep growing, at what prices, and which moves (export expansion, capacity) are safe in every plausible future?",
-   "Forecast horizon": "To December 2027 (14 months ahead), monthly data",
+   "Forecast horizon": "to December 2027 (14 months ahead), monthly data",
    "Scenario horizon": "To 2030",
    "Why this context matters": "Operating in China needs close attention to regulation, which is strict and changing: new solar projects moved to market pricing in June 2025 (S15) and the PV export tax rebate ended in April 2026 (S14). Competition is fierce: the largest makers lost money in 2025, with gross margins around 1% (S22), so the company must stand out on price and innovation. Climate policy supports solar: carbon reduction is a target of the 15th Five-Year Plan (S10), China aims for 3,600 GW of wind and solar by 2035 (S30) and installed a record 315 GW of solar in 2025 (S17), although new installations are falling in 2026 (S19).",
    "Data mode": "Dated snapshot, refreshed monthly by a scheduled GitHub Action; the date is shown on the board",
@@ -483,6 +483,18 @@ window.BOARD = {
     "Checked by": "Script (build.py)",
     "Date": "2026-11-26",
     "Note": "Ember (board) vs UN Comtrade annual"
+   },
+   {
+    "ID": "DC7",
+    "Indicator": "Export volume, panels + cells, kt",
+    "Period": "2026-09",
+    "Value on board": 1214.7,
+    "Value at source": 1214.7,
+    "Match?": null,
+    "Source ID": "S11",
+    "Checked by": "Team (own Ember download)",
+    "Date": "2026-11-28",
+    "Note": "Independent download of the Ember file; the team total incl. wafers is 1,226.7 kt, the board excludes wafers"
    }
   ],
   "pestle": [
@@ -1083,74 +1095,152 @@ window.BOARD = {
     "Effect on quality": "One consistent story; every framework row has a sourced fact",
     "Screenshot / version link": "docs/Business_Intelligence_final.docx",
     "Owner": "Tech lead + team"
+   },
+   {
+    "Stage": "5",
+    "Date": "2026-11-29",
+    "Title": "User test and revision",
+    "Issue or feedback": "Two outside testers, 6 tasks each. Tester 1: 4 done, 2 partly (Sep 2026 figure differed from own Ember download; kt not explained on Overview; \"China customs\" unclear; Base line looked black). Tester 2: all 6 done; changing assumptions could be unclear to a new user",
+    "Changes made": "Traced the difference to wafers (board excludes them; panels + cells match exactly). Unit line under the KPIs; header explains that Ember compiles customs weight and value; Base scenario colour changed to blue; step-by-step \"Try a different future\" box above the scenario cards",
+    "Prompt or code example": "Prompt: \"Here are the user test notes. Fix what is broken and record the test.\"",
+    "Verification performed": "Tester total matched the board to 0.1 kt once wafers were removed (Data checks DC7); page re-rendered at 1440/768 px without errors",
+    "Effect on quality": "Units, sources and scenario lines are easier to read; the test also produced an independent data check",
+    "Screenshot / version link": "docs/screenshots/v4-*",
+    "Owner": "Tech lead + team"
    }
   ],
   "usertest": [
    {
     "ID": "T1",
-    "Tester (role only)": null,
-    "Date": null,
+    "Tester (role only)": "Tester 1",
+    "Date": "2026-11-28",
     "Task": "Find the latest export figure, its unit and its source",
-    "Completed?": null,
-    "Problem observed": null,
-    "Severity": null,
-    "Fix": null,
-    "Fixed in version": null
+    "Completed?": "Partly",
+    "Problem observed": "Found the latest figures, but a self-downloaded Ember value for Sep 2026 (1,227 kt) differed from the board (1,214.7 kt); \"China customs\" in the header was unclear because the customs site shows values only; unit kt explained only on the Evidence tab",
+    "Severity": "Medium",
+    "Fix": "Difference traced to wafers (board = panels + cells, which matches exactly). Unit line under the KPI row (kt = thousand tonnes, wafers excluded); header now says Ember compiles China customs weight and value",
+    "Fixed in version": "v4 (29.11)"
    },
    {
     "ID": "T2",
-    "Tester (role only)": null,
-    "Date": null,
+    "Tester (role only)": "Tester 1",
+    "Date": "2026-11-28",
     "Task": "Explain what the forecast shows and how uncertain it is",
-    "Completed?": null,
-    "Problem observed": null,
-    "Severity": null,
-    "Fix": null,
-    "Fixed in version": null
+    "Completed?": "Yes",
+    "Problem observed": "Understood the four views and the method note; called the shaded band a confidence interval",
+    "Severity": "Low",
+    "Fix": "No change: legend and Terms already say it is an indicative range, not a statistical interval",
+    "Fixed in version": "v4 (29.11)"
    },
    {
     "ID": "T3",
-    "Tester (role only)": null,
-    "Date": null,
+    "Tester (role only)": "Tester 1",
+    "Date": "2026-11-28",
     "Task": "Tell observed data, forecast and assumptions apart on the main chart",
-    "Completed?": null,
-    "Problem observed": null,
-    "Severity": null,
-    "Fix": null,
-    "Fixed in version": null
+    "Completed?": "Partly",
+    "Problem observed": "Black actual, dashed forecast and shaded future recognised; unsure whether the Base scenario line was dark blue or black",
+    "Severity": "Medium",
+    "Fix": "Base scenario colour changed from dark slate to blue, clearly different from the black actual line",
+    "Fixed in version": "v4 (29.11)"
    },
    {
     "ID": "T4",
-    "Tester (role only)": null,
-    "Date": null,
+    "Tester (role only)": "Tester 1",
+    "Date": "2026-11-28",
     "Task": "Change one scenario assumption and say what happens to the manufacturer's profit",
-    "Completed?": null,
-    "Problem observed": null,
-    "Severity": null,
-    "Fix": null,
-    "Fixed in version": null
+    "Completed?": "Yes",
+    "Problem observed": "Raised and lowered the Base export price; profit moved up and down as expected",
+    "Severity": "Low",
+    "Fix": "None needed",
+    "Fixed in version": "-"
    },
    {
     "ID": "T5",
-    "Tester (role only)": null,
-    "Date": null,
+    "Tester (role only)": "Tester 1",
+    "Date": "2026-11-28",
     "Task": "Name the actions that are safe in every scenario and one that depends on a signpost",
-    "Completed?": null,
-    "Problem observed": null,
-    "Severity": null,
-    "Fix": null,
-    "Fixed in version": null
+    "Completed?": "Yes",
+    "Problem observed": "Named all four Start-now options correctly",
+    "Severity": "Low",
+    "Fix": "None needed",
+    "Fixed in version": "-"
    },
    {
     "ID": "T6",
-    "Tester (role only)": null,
-    "Date": null,
+    "Tester (role only)": "Tester 1",
+    "Date": "2026-11-28",
     "Task": "Find out how to refresh the data",
-    "Completed?": null,
-    "Problem observed": null,
-    "Severity": null,
-    "Fix": null,
-    "Fixed in version": null
+    "Completed?": "Yes",
+    "Problem observed": "Explained the monthly GitHub Action and rebuild on change",
+    "Severity": "Low",
+    "Fix": "None needed",
+    "Fixed in version": "-"
+   },
+   {
+    "ID": "T1-2",
+    "Tester (role only)": "Tester 2",
+    "Date": "2026-11-29",
+    "Task": "Find the latest export figure, its unit and its source",
+    "Completed?": "Yes",
+    "Problem observed": "Found it easily",
+    "Severity": "Low",
+    "Fix": "-",
+    "Fixed in version": "-"
+   },
+   {
+    "ID": "T2-2",
+    "Tester (role only)": "Tester 2",
+    "Date": "2026-11-29",
+    "Task": "Explain what the forecast shows and how uncertain it is",
+    "Completed?": "Yes",
+    "Problem observed": "Explained the forecast and scenario views",
+    "Severity": "Low",
+    "Fix": "-",
+    "Fixed in version": "-"
+   },
+   {
+    "ID": "T3-2",
+    "Tester (role only)": "Tester 2",
+    "Date": "2026-11-29",
+    "Task": "Tell observed data, forecast and assumptions apart on the main chart",
+    "Completed?": "Yes",
+    "Problem observed": "-",
+    "Severity": "Low",
+    "Fix": "-",
+    "Fixed in version": "-"
+   },
+   {
+    "ID": "T4-2",
+    "Tester (role only)": "Tester 2",
+    "Date": "2026-11-29",
+    "Task": "Change one scenario assumption and say what happens to the manufacturer's profit",
+    "Completed?": "Yes",
+    "Problem observed": "Changed assumptions and saw the scenario values move; said that changing assumptions could be unclear to a new user",
+    "Severity": "Medium",
+    "Fix": "Step-by-step \"Try a different future\" box above the scenario cards; button renamed \"Adjust assumptions (sliders)\"",
+    "Fixed in version": "v4 (29.11)"
+   },
+   {
+    "ID": "T5-2",
+    "Tester (role only)": "Tester 2",
+    "Date": "2026-11-29",
+    "Task": "Name the actions that are safe in every scenario and one that depends on a signpost",
+    "Completed?": "Yes",
+    "Problem observed": "Named the four Start-now options and assembly abroad as waiting for a signal",
+    "Severity": "Low",
+    "Fix": "-",
+    "Fixed in version": "-"
+   },
+   {
+    "ID": "T6-2",
+    "Tester (role only)": "Tester 2",
+    "Date": "2026-11-29",
+    "Task": "Find out how to refresh the data",
+    "Completed?": "Yes",
+    "Problem observed": "Monthly GitHub Action on the 3rd",
+    "Severity": "Low",
+    "Fix": "-",
+    "Fixed in version": "-"
    }
   ],
   "ai": [

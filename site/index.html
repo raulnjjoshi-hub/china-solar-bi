@@ -24,7 +24,7 @@
   --accent:#A64B05;      /* solar amber: highlights only */
   --accent-soft:#FBF1E6;
   --fc-fill:#F6F1E8;     /* forecast region */
-  --sc-base:#334155;     /* scenario: base */
+  --sc-base:#2F5AA8;     /* scenario: base (blue, distinct from the black actual line; user test 28.11) */
   --sc-chal:#B42318;     /* scenario: challenging */
   --sc-opt:#0B8F7A;      /* scenario: optimistic (lines) */
   --sc-opt-ink:#0A6E63;  /* optimistic as text */
@@ -371,7 +371,7 @@ const verdictTag=k=>({bench:tag('plain','Benchmark'),none:tag('prop','Not scored
 /* ================= header ================= */
 function header(){const b=C.brief||{},s=volSer();
   $('h-sub').textContent=`For the leadership of ${(b['Intended user']||'a privately owned Chinese PV manufacturer').replace(/^A /,'a ').replace(/ \([^)]*\)$/,'')}.`;
-  const src=B.meta.demo?'<b style="color:var(--down)">Demo data, not evidence</b>':'Sources <b>Ember</b> (China customs; electricity data), cross-checked with <b>UN Comtrade</b>';
+  const src=B.meta.demo?'<b style="color:var(--down)">Demo data, not evidence</b>':'Sources <b>Ember</b> (China customs records of export weight and value, compiled by Ember; electricity data), cross-checked with <b>UN Comtrade</b>';
   $('meta').innerHTML=`${src}<br>${s?`Data to <b>${esc(fmtMonth(s.time[s.time.length-1]))}</b> · `:''}Updated <b>${esc(fmtDate(B.meta.snapshot||B.meta.built))}</b>`;
   $('demo').innerHTML=B.meta.demo?'<div class="note demo"><b>Demo mode.</b> Synthetic placeholder series for layout testing. Real data replaces them once data/processed/catalog.json exists.</div>':''}
 
@@ -431,6 +431,7 @@ function renderOverview(){const b=C.brief||{},v=volSer(),fc=v.fc.methods[method(
     <div><div class="k">Key question</div><div class="v">${esc(b['Key question']||'—')}</div></div>
     <div><div class="k">Horizon</div><div class="v">Forecast ${esc((b['Forecast horizon']||'12 months').replace(/, monthly data/,''))}; scenarios ${esc((b['Scenario horizon']||'to 2030').toLowerCase())}</div></div></div></div>
    ${obs.concat(domSer()?[domSer()]:[]).slice(0,4).map(kpiTile).join('')}
+   <p class="small c-12" style="margin:-4px 0 0">kt = thousand tonnes of solar cells and modules (panels + cells; wafers excluded). bn USD = billion US dollars. TWh = terawatt hours of electricity.</p>
    <div class="card c-8 bottomline"><div class="card-head"><div><h2>Management memo</h2><p class="small" style="margin-top:2px">Team narrative for 2027. Numbers update from the data and the current scenario settings.</p></div>${TAG.ass}</div>${memo()}</div>
    <div class="stack c-4"><div class="card"><div class="card-head"><div><h2>Scenario outlook</h2></div>${TAG.out}</div>${scenarioBars()}<p style="margin:12px 0 0"><a href="#outlook">Explore the scenarios →</a></p></div>
    <div class="card"><div class="card-head"><div><h2>What to do</h2><p class="takeaway">From the options scored under Strategy and the signposts that tell us when to act.</p></div></div>
@@ -464,7 +465,7 @@ function renderOutlook(){const s=volSer(),n=s.val.length,mk=method(s),fc=s.fc.me
     <p class="story" title="${esc(sc.story)}">${esc(sc.story)}</p>
     <div class="nums"><div>Exports, ${esc(shortUnit(s.unit))}/mo<b>${fv(r.o.V)}</b></div><div>Domestic, TWh/mo<b>${r.o.G==null?'–':fv(r.o.G)}</b></div><div>Profit / 100<b>${f2(r.o.E)}</b></div></div>
     <p class="small" style="margin:8px 0 0">Revenue index ${f1(r.o.R)} · price index ${f1(r.o.P)} · margin ${f1(r.o.mg)}% · news effect ${sgn(r.o.E-r.o0.E,2)}</p>
-    <details class="adj" data-open="${sc.id}" ${S.open[sc.id]?'open':''}><summary>Adjust assumptions ${TAG.ass}</summary>
+    <details class="adj" data-open="${sc.id}" ${S.open[sc.id]?'open':''}><summary>Adjust assumptions (sliders) ${TAG.ass}</summary>
      ${meta.map(([k,l,u,a,b,st])=>`<div class="srow"><div class="lbl">${l}<span>${u}${e[k]?' · news adds '+sgn(e[k]):''}</span></div><input type="range" data-p="${sc.id}.${k}" min="${a}" max="${b}" step="${st}" value="${S.params[sc.id][k]}" aria-label="${esc(sc.short+' scenario: '+l)}"><span class="val">${S.params[sc.id][k]}</span></div>`).join('')}
      ${sc.why?`<p class="small" style="margin-top:12px">${esc(sc.why)} ${sc.src?'('+esc(sc.src)+')':''}</p>`:''}</details></div>`}).join('');
   const G=allSignals();
@@ -481,6 +482,7 @@ function renderOutlook(){const s=volSer(),n=s.val.length,mk=method(s),fc=s.fc.me
      <div class="seg" role="group" aria-label="Measure">${[['vol','Exports'],['dom','Domestic demand'],['rev','Company revenue'],['ebit','Company profit']].filter(([k])=>k!=='dom'||domSer()).map(([k,l])=>`<button data-metric="${k}" aria-pressed="${S.metric===k}">${l}</button>`).join('')}</div></div>
     <div id="chart-x"></div>
     <div class="card-foot">${vol?`${TAG.obs} Actual: ${dom?'Ember electricity data':'Ember, China customs'}. ${TAG.mod} Forecast: ${esc(sfc.label.toLowerCase())}, shaded indicative range. `:''}${TAG.out} Scenario lines apply each scenario's assumptions and the news below. Possible futures, not predictions; no probabilities.</div></div>
+   <div class="card c-12 howto" style="padding:12px 18px"><b style="font-weight:600">Try a different future:</b> 1) In a scenario card below, click <b style="font-weight:600">Adjust assumptions</b>. 2) Move a slider: export volume (% per year), export price (% per year) or operating margin. 3) The chart above and the card\'s profit figure update straight away; pick <b style="font-weight:600">Company profit</b> at the top to see the effect on Company C. To undo, use <b style="font-weight:600">Evidence and method \u2192 About \u2192 Reset my changes</b>.</div>
    ${cards}
    <div class="card c-8"><div class="card-head"><div><h3>News that shifts the scenarios</h3><p class="takeaway" style="font-size:var(--fs-small)">Switch an item off to see its effect. Numbers show the change in operating profit per 100 of today's revenue by ${fmtMonth(B.series[0].fc.aheadTime[H-1])}.</p></div></div>
     ${news||empty('No news items yet (Signals sheet).')}
