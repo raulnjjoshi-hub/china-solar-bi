@@ -54,8 +54,7 @@ and screenshots so the two can be cross-referenced.
   evidence or sources and some claims contradicted 2025-2026 facts; a signpost had no data.
 - **Changes:** export share set to 0% (exporting is an option to test). Team's PESTLE/Diamond text placed next to dated
   evidence and source IDs; notes added where evidence disagrees. Memo: March peak and record computed from
-  data; "demand for PV cells" corrected to exports. Word file returned with tracked changes and a comment for the team
-  (docs/Business_Intelligence_final_tracked.docx). Then: scenario volume/price/margin and option scores drafted from the evidence (prices now rise in Base and
+  data; "demand for PV cells" corrected to exports. Word file returned to the team with tracked changes and a comment; the team accepted them. Then: scenario volume/price/margin and option scores drafted from the evidence (prices now rise in Base and
   Optimistic, as 2025-26 data show; starting margin 1%); sources trimmed from 42 to the 20 that carry the board's claims.
 - **Verification:** memo figures re-read from the rendered board; scripted check that every source ID cited on the board
   exists in Sources (0 missing); Word file validated and rendered; no console errors.
