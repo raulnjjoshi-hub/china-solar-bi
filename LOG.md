@@ -23,8 +23,7 @@ and screenshots so the two can be cross-referenced.
   Monthly 2024 sum = 2024 annual total (0.00% difference). Out-of-sample: 2025 forecast vs 2025 annual actual:
   volume trend -0.1%, seasonal naive -6.2%; value trend -20.7% (price fall slowed in 2025), naive +8.5%.
 - **Effect:** board runs on real, traceable data; the forecast is validated twice (holdout + later actual).
-- **Remaining:** series ends 2024-12, ~2 years before the snapshot. Options: mirror data (partners' imports
-  from China, available into 2025) or China Customs monthly releases.
+- **Remaining:** series ends 2024-12, ~2 years before the snapshot (resolved in Stage 4 by switching to Ember).
 
 ## Stage 3: Condensed structure and UI polish (24-25.11.2026)
 - **Issue:** 9 tabs; forecast, scenarios and news on separate pages made the outlook hard to follow; generic styling.

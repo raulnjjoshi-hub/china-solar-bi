@@ -1,6 +1,6 @@
 window.BOARD = {
  "meta": {
-  "built": "2026-11-29 20:04",
+  "built": "2026-11-29 20:09",
   "demo": false,
   "snapshot": "2026-11-26",
   "horizon": 14
@@ -24,11 +24,11 @@ window.BOARD = {
    {
     "ID": "F1",
     "Indicator": "China exports of PV cells and modules, volume (and value)",
-    "Source and dataset": "UN Comtrade, HS 854142 (cells) and 854143 (modules), reporter China, by partner",
-    "Frequency / unit": "Monthly; kg or units, USD",
+    "Source and dataset": "Ember China Solar Exports (China customs data, S11); cross-checked with UN Comtrade HS 854142 + 854143 (S1)",
+    "Frequency / unit": "Monthly; kg (shown as kt), USD",
     "Why it fits the user": "Directly matches the manufacturer's export decision; can be split by destination market",
     "Problems to handle": "HS codes split in 2022 (before that, code 854140 also included LEDs), so the clean series starts 2022. Value fell with prices: show volume and value together.",
-    "Tech lead view": "Recommended main target"
+    "Tech lead view": "Chosen"
    },
    {
     "ID": "F2",
@@ -509,7 +509,7 @@ window.BOARD = {
     "Direction": "Hurts manufacturer",
     "Model driver": "Western market access",
     "Scenarios affected": "A, B, C",
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -523,7 +523,7 @@ window.BOARD = {
     "Direction": "Mixed",
     "Model driver": "Supply discipline",
     "Scenarios affected": "B",
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -537,7 +537,7 @@ window.BOARD = {
     "Direction": "Hurts manufacturer",
     "Model driver": "Export price",
     "Scenarios affected": "A, C",
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -547,11 +547,11 @@ window.BOARD = {
     "Evidence: fact as stated, with date": "In the 12 months to Oct 2026 the Middle East, Latin America and Africa took 31.5% of China's export weight, up from 30.7% a year earlier (S11). Mar 2026: record exports to Africa (10 GW) and Asia (39 GW) (S12).",
     "Source ID": "S11, S12",
     "Indicator": "Exports by destination",
-    "Effect on the manufacturer (our judgement)": "emerging markets are where export demand grows fastest, so they are the natural first step if Company C starts exporting (our first option).",
+    "Effect on the manufacturer (our judgement)": "Emerging markets are where export demand grows fastest, so they are the natural first step if Company C starts exporting (our first option).",
     "Direction": "Helps manufacturer",
     "Model driver": "Export volume",
     "Scenarios affected": "A, C",
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -565,7 +565,7 @@ window.BOARD = {
     "Direction": "Mixed",
     "Model driver": "Domestic demand",
     "Scenarios affected": "A, B",
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -579,7 +579,7 @@ window.BOARD = {
     "Direction": "Mixed",
     "Model driver": "Technology",
     "Scenarios affected": "B",
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -589,11 +589,11 @@ window.BOARD = {
     "Evidence: fact as stated, with date": "The EU Forced Labour Regulation applies from 14 Dec 2027 to all products sold in or exported from the EU (S26).",
     "Source ID": "S26",
     "Indicator": "Share of exports going to the EU and US",
-    "Effect on the manufacturer (our judgement)": "matters only if Company C exports to the EU or US. It would then have to prove where its polysilicon comes from.",
+    "Effect on the manufacturer (our judgement)": "Matters only if Company C exports to the EU or US. It would then have to prove where its polysilicon comes from.",
     "Direction": "Hurts manufacturer",
     "Model driver": "Western market access",
     "Scenarios affected": "A, B",
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -607,7 +607,7 @@ window.BOARD = {
     "Direction": "Mixed",
     "Model driver": "Domestic demand",
     "Scenarios affected": "A, B, C",
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -621,7 +621,7 @@ window.BOARD = {
     "Direction": "Mixed",
     "Model driver": "Cost / margin",
     "Scenarios affected": "A, B",
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    }
   ],
@@ -635,7 +635,7 @@ window.BOARD = {
     "Indicator": "Export unit value",
     "Implication for the manufacturer": "China has a wealth of expertise and a large workforce. In addition, the production equipment is of high quality and the supply of raw materials is guaranteed. Note (27.11): raw materials are mostly made in China (S8), but forced-labour rules (EU ban from Dec 2027, S26) affect exports.",
     "Model driver": null,
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -647,7 +647,7 @@ window.BOARD = {
     "Indicator": "China solar generation; new installations",
     "Implication for the manufacturer": "Solar panels are in high demand due to climate change and the emergence of new forms of energy. Both businesses and private individuals are looking for new, cost-effective ways to generate energy. Note (27.11): home demand is large but falling in 2026 (S19).",
     "Model driver": null,
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -659,7 +659,7 @@ window.BOARD = {
     "Indicator": null,
     "Implication for the manufacturer": "China has strong manufacturing capabilities for a wide range of products, as well as supply chains covering everything from the transport of raw materials to the delivery of finished goods to buyers.",
     "Model driver": null,
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -671,7 +671,7 @@ window.BOARD = {
     "Indicator": "Export unit value",
     "Implication for the manufacturer": "The company's strategy is to be prepared to adapt quickly, as the sector is highly competitive and quality is a prerequisite for its operations. Consequently, the company must maintain competitive prices and ensure it uses state-of-the-art technology.",
     "Model driver": null,
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -683,7 +683,7 @@ window.BOARD = {
     "Indicator": null,
     "Implication for the manufacturer": "The Chinese government supports the use of renewable energy sources and publicly encourages businesses and individuals to use them. Note (27.11): support now works more through targets than subsidies (S15, S14).",
     "Model driver": null,
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    },
    {
@@ -695,7 +695,7 @@ window.BOARD = {
     "Indicator": "Export volume",
     "Implication for the manufacturer": "Various sudden events around the world present both risks and opportunities for the company. However, the use of renewable energy sources is the way forward, and this cannot be denied.",
     "Model driver": null,
-    "Owner": "Member B",
+    "Owner": "Helmi Kojonen",
     "Status": "Verified"
    }
   ],
@@ -767,7 +767,7 @@ window.BOARD = {
     "max": 20.0,
     "label": "Starting operating margin",
     "unit": "%",
-    "basis": "close to the 2025 gross margins of the market leaders (Longi 0.81%, Trina 1.02%; both made net losses, S22). 1% operating is optimistic for a smaller firm.",
+    "basis": "Close to the 2025 gross margins of the market leaders (Longi 0.81%, Trina 1.02%; both made net losses, S22). 1% operating is optimistic for a smaller firm.",
     "status": "Verified"
    },
    "share": {
@@ -891,8 +891,8 @@ window.BOARD = {
     "Tripped when": "below",
     "Points to": "Challenging",
     "Action if tripped": "Protect cash; stop expanding capacity",
-    "Why this threshold": "a fall of more than 15% in a year means the price war is back; matches the Challenging scenario. Team to confirm.",
-    "Owner": "Member C",
+    "Why this threshold": "A fall of more than 15% in a year means the price war is back; matches the Challenging scenario. Team to confirm.",
+    "Owner": "Ilmari Parviala",
     "Status": "Verified"
    },
    {
@@ -905,7 +905,7 @@ window.BOARD = {
     "Points to": "Challenging",
     "Action if tripped": "Accelerate emerging-market sales and overseas assembly",
     "Why this threshold": "EU+US share is 35% now (12-month average); below 30% means Western access is closing. Team to confirm.",
-    "Owner": "Member C",
+    "Owner": "Ilmari Parviala",
     "Status": "Verified"
    },
    {
@@ -918,7 +918,7 @@ window.BOARD = {
     "Points to": "Challenging",
     "Action if tripped": "Cut marginal capacity; shift sales to emerging markets",
     "Why this threshold": "Replaces NBS cell output, which has no data on the board. Volume is -4% now; a fall of over 10% means demand is clearly shrinking.",
-    "Owner": "Member C",
+    "Owner": "Ilmari Parviala",
     "Status": "Verified"
    },
    {
@@ -931,7 +931,7 @@ window.BOARD = {
     "Points to": "Optimistic",
     "Action if tripped": "Scale EU sales and compliance work",
     "Why this threshold": "EU imports from China (Ember destination data) growing over 10% a year means the energy-security boom. Team to confirm.",
-    "Owner": "Member C",
+    "Owner": "Ilmari Parviala",
     "Status": "Verified"
    }
   ],
@@ -960,7 +960,7 @@ window.BOARD = {
      "C": 2
     },
     "sig": "G2",
-    "why": "export growth is outside China (S19, S11); in Challenging all Chinese exporters crowd into the same markets.",
+    "why": "Export growth is outside China (S19, S11); in Challenging all Chinese exporters crowd into the same markets.",
     "bench": false,
     "status": "Verified"
    },
@@ -974,7 +974,7 @@ window.BOARD = {
      "C": -1
     },
     "sig": "G2",
-    "why": "costly for a domestic-only firm, and tariffs and forced-labour checks follow component origin (S24, S26); pays only if a market demands local production.",
+    "why": "Costly for a domestic-only firm, and tariffs and forced-labour checks follow component origin (S24, S26); pays only if a market demands local production.",
     "bench": false,
     "status": "Verified"
    },
@@ -988,7 +988,7 @@ window.BOARD = {
      "C": -1
     },
     "sig": "G1, G3",
-    "why": "margins near zero; leaders lost money in 2025 (S22); shedding weak lines helps most in Challenging, loses share in a boom.",
+    "why": "Margins near zero; leaders lost money in 2025 (S22); shedding weak lines helps most in Challenging, loses share in a boom.",
     "bench": false,
     "status": "Verified"
    },
@@ -1016,7 +1016,7 @@ window.BOARD = {
      "C": 1
     },
     "sig": "",
-    "why": "cheap and required before any EU sale (EU forced-labour ban from 14 Dec 2027, S26); matters only if the company exports.",
+    "why": "Cheap and required before any EU sale (EU forced-labour ban from 14 Dec 2027, S26); matters only if the company exports.",
     "bench": false,
     "status": "Verified"
    },
@@ -1030,7 +1030,7 @@ window.BOARD = {
      "C": 1
     },
     "sig": "",
-    "why": "curtailment and negative prices create demand for storage (S17, S19); a new business needing new skills.",
+    "why": "Curtailment and negative prices create demand for storage (S17, S19); a new business needing new skills.",
     "bench": false,
     "status": "Verified"
    }
@@ -1322,7 +1322,7 @@ window.BOARD = {
     "Purpose": "Find sources for PESTLE, Diamond and scenarios",
     "What it produced": "Evidence pack: 34 dated facts, 23 sources",
     "Outcome": "Revised",
-    "Why / how we checked": "Facts paraphrased with links; team to open each link; later trimmed to the 20 strongest sources"
+    "Why / how we checked": "Facts paraphrased with links; the team opened and verified each one; later trimmed to the 20 strongest sources, two paywalled ones replaced"
    },
    {
     "ID": "AI9",
@@ -5889,5 +5889,5 @@ window.BOARD = {
    }
   }
  },
- "readme": "# China Solar PV Export Board (Group 7)\n\nBusiness Intelligence and the Global Business Environment, TSE, autumn 2026. Assignment 2.\n\nA BI board for Company C, a privately owned Chinese solar panel manufacturer that sells only in China, to\nChinese companies and private individuals. Management must decide how to meet growing demand while preparing for\nsudden change: how much capacity to run and whether to start exporting. Public customs and electricity data feed a\nvalidated forecast to December 2027 and three scenarios (Base, Challenging, Optimistic); options are tested against them.\n\n- **Live board:** https://raulnjjoshi-hub.github.io/china-solar-bi/\n- **Backup:** `site/` folder in the submission zip; open `site/index.html` in any browser (works offline).\n\n## How to open and use\n\n1. Open the link (or `site/index.html`). No account needed.\n2. **Overview:** key figures, the management memo for 2027, scenario outlook and what to do.\n3. **Outlook:** forecast and scenarios in one chart. Pick a measure (exports, domestic demand, company revenue or\n   profit), open a scenario to move its sliders, switch news items on and off.\n4. **Strategy:** where China's exports go, option scores (start now / prepare, then trigger) and signposts.\n5. **Context:** why the context matters, PESTLE and Porter's Diamond, each row with evidence and a source ID.\n6. **Evidence:** data and holdout test, cross-check, sources, method, development log, AI use, limits.\n7. Slider and score changes are kept only in your browser.\n\nTags on the board: `observed` = public data, `modelled` = forecast, `assumption` = team choice,\n`proposal`/`draft` = not yet confirmed by the team.\n\n## Live or snapshot\n\nDated snapshot. A GitHub Action (`.github/workflows/build.yml`) re-fetches the public data on the\n3rd of each month, rebuilds, commits the snapshot and redeploys. It also rebuilds on every push.\nThe snapshot date is shown top right of the board.\n\n## How it is built\n\n```\ncontent/team.xlsx        all team-written content (sources, PESTLE, scenarios, options, log...)\nscripts/fetch.py         downloads public data -> data/raw (dated) and data/processed (tidy CSV)\nscripts/build.py         reads team.xlsx + data/processed, computes forecasts + holdout -> site/data.js\nsite/index.html          the board (plain HTML/JS, no external libraries)\nscripts/make_template.py regenerates an empty team workbook (structure reference)\n```\n\nRun locally:\n\n```bash\npip install -r requirements.txt\npython scripts/fetch.py      # downloads Ember data; --offline reprocesses the saved files in data/raw/ember\npython scripts/build.py      # --demo forces synthetic placeholder data\n# open site/index.html\n```\n\n## Refresh procedure\n\n- **Data:** automatic monthly, or Actions tab > \"Refresh data and deploy board\" > Run workflow.\n- **Team content:** edit `content/team.xlsx`, push. The board rebuilds.\n\n## Other documents\n\n- `LOG.md`: development log (stages 1-5) with screenshots in `docs/screenshots/`.\n- `docs/Reflection_Group7.docx`: team reflection.\n- `content/forecast_check_data.xlsx`: data the team used to re-compute the forecast errors in Excel.\n\n## Data sources\n\nMain data (all monthly, dated snapshot, raw files in `data/raw/ember/`):\n- **S11** Ember, China Solar Exports (from China customs): panels and cells, weight, value, destination, 2017-01 to 2026-10.\n- **S6** Ember, monthly electricity data: China solar generation (TWh), 2016-01 to 2026-10. Proxy for domestic demand.\n- **S1** UN Comtrade, HS 854142 + 854143, China exports: independent cross-check (Ember matches within 0.003%).\n\nThe **Sources** table on the Evidence tab (generated from `team.xlsx > Sources`) lists all 20 sources with table-level\nlinks, variables, units, coverage, access dates and transformations.\n\n## Tools used\n\nClaude (Anthropic) was the only AI tool: the tech lead used it for planning, code, data retrieval, source search and editing; team members used it to explore datasets and draft their parts. Python 3.12, openpyxl,\nGitHub Actions, GitHub Pages. See the AI use sheet / Method and log tab for what was accepted,\nrevised or rejected.\n\n## Limitations\n\nCompany figures are illustrative. Signal effects and option scores are team judgement. Forecast\nranges are indicative (±1.28 × holdout RMSE), not statistical intervals. Ember republishes customs data, so recent months may be revised. Domestic demand is judged from solar generation,\nwhich follows the installed stock and likely overstates panel demand in 2026, when new installations fell. Export GW\nis Ember's estimate. Full list on the Evidence tab.\n"
+ "readme": "# China Solar PV Export Board (Group 7)\n\nBusiness Intelligence and the Global Business Environment, TSE, autumn 2026. Assignment 2.\n\nA BI board for Company C, a privately owned Chinese solar panel manufacturer that sells only in China, to\nChinese companies and private individuals. Management must decide how to meet growing demand while preparing for\nsudden change: how much capacity to run and whether to start exporting. Public customs and electricity data feed a\nvalidated forecast to December 2027 and three scenarios (Base, Challenging, Optimistic); options are tested against them.\n\n- **Live board:** https://raulnjjoshi-hub.github.io/china-solar-bi/\n- **Backup:** `site/` folder in the submission zip; open `site/index.html` in any browser (works offline).\n\n## How to open and use\n\n1. Open the link (or `site/index.html`). No account needed.\n2. **Overview:** key figures, the management memo for 2027, scenario outlook and what to do.\n3. **Outlook:** forecast and scenarios in one chart. Pick a measure (exports, domestic demand, company revenue or\n   profit), open a scenario to move its sliders, switch news items on and off.\n4. **Strategy:** where China's exports go, option scores (start now / prepare, then trigger) and signposts.\n5. **Context:** why the context matters, PESTLE and Porter's Diamond, each row with evidence and a source ID.\n6. **Evidence:** data and holdout test, cross-check, sources, method, development log, AI use, limits.\n7. Slider and score changes are kept only in your browser (Evidence > About > Reset my changes).\n\nTags on the board: `observed` = public data, `modelled` = forecast, `assumption` = team choice.\n\n## Live or snapshot\n\nDated snapshot. A GitHub Action (`.github/workflows/build.yml`) re-fetches the public data on the\n3rd of each month, rebuilds, commits the snapshot and redeploys. It also rebuilds on every push.\nThe snapshot date is shown top right of the board.\n\n## How it is built\n\n```\ncontent/team.xlsx        all team-written content (sources, PESTLE, scenarios, options, log...)\nscripts/fetch.py         downloads public data -> data/raw (dated) and data/processed (tidy CSV)\nscripts/build.py         reads team.xlsx + data/processed, computes forecasts + holdout -> site/data.js\nsite/index.html          the board (plain HTML/JS, no external libraries)\nscripts/make_template.py regenerates an empty team workbook (structure reference)\n```\n\nRun locally:\n\n```bash\npip install -r requirements.txt\npython scripts/fetch.py      # downloads Ember data; --offline reprocesses the saved files in data/raw/ember\npython scripts/build.py      # --demo forces synthetic placeholder data\n# open site/index.html\n```\n\n## Refresh procedure\n\n- **Data:** automatic monthly, or Actions tab > \"Refresh data and deploy board\" > Run workflow.\n- **Team content:** edit `content/team.xlsx`, push. The board rebuilds.\n\n## Other documents\n\n- `LOG.md`: development log (stages 1-5) with screenshots in `docs/screenshots/`.\n- `docs/Reflection_Group7.docx`: team reflection.\n- `content/forecast_check_data.xlsx`: data the team used to re-compute the forecast errors in Excel.\n\n## Data sources\n\nMain data (all monthly, dated snapshot, raw files in `data/raw/ember/`):\n- **S11** Ember, China Solar Exports (from China customs): panels and cells, weight, value, destination, 2017-01 to 2026-10.\n- **S6** Ember, monthly electricity data: China solar generation (TWh), 2016-01 to 2026-10. Proxy for domestic demand.\n- **S1** UN Comtrade, HS 854142 + 854143, China exports: independent cross-check (Ember matches within 0.003%).\n\nThe **Sources** table on the Evidence tab (generated from `team.xlsx > Sources`) lists all 20 sources with table-level\nlinks, variables, units, coverage, access dates and transformations.\n\n## Tools used\n\nClaude (Anthropic) was the only AI tool: the tech lead used it for planning, code, data retrieval, source search and editing; team members used it to explore datasets and draft their parts. Python 3.12, openpyxl,\nGitHub Actions, GitHub Pages. What was accepted, revised or rejected is listed on the Evidence tab (AI use) and in the AI use sheet.\n\n## Limitations\n\nCompany figures are illustrative. Signal effects and option scores are team judgement. Forecast\nranges are indicative (±1.28 × holdout RMSE), not statistical intervals. Ember republishes customs data, so recent months may be revised. Domestic demand is judged from solar generation,\nwhich follows the installed stock and likely overstates panel demand in 2026, when new installations fell. Export GW\nis Ember's estimate. Full list on the Evidence tab.\n"
 };

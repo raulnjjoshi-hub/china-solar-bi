@@ -577,7 +577,7 @@ function renderEvidence(){const s=evSer(),n=s.val.length,mk=method(s),fc=s.fc.me
     <ul class="plain-list">${LIMITS.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
    ${B.readme?`<div class="card c-12 anchor md" id="ev-readme"><div class="card-head"><div><h2>README</h2><p class="small" style="margin-top:2px">How to open and use the board, data sources, refresh procedure, tools and limitations. Same text as <code>README.md</code> in the submission.</p></div></div>${mdHTML(B.readme)}</div>`:''}
    <div class="card c-12 anchor" id="ev-about"><h2 style="margin-bottom:8px">About this board</h2>
-    <p>Group 7, Business Intelligence and the Global Business Environment, Turku School of Economics, autumn 2026. ${TAG.obs} public data and facts from sources the team read · ${TAG.mod} forecasts, validated on a holdout · ${TAG.ass} inputs the team chose · ${tag('prop','Proposal')} content not yet reviewed. Scenarios carry no probabilities.</p>
+    <p>Group 7, Business Intelligence and the Global Business Environment, Turku School of Economics, autumn 2026. ${TAG.obs} public data and facts from sources the team read · ${TAG.mod} forecasts, validated on a holdout · ${TAG.ass} inputs the team chose. Scenarios carry no probabilities.</p>
     <p>The team writes all content in <code>content/team.xlsx</code>. <code>scripts/fetch.py</code> downloads the public data; <code>scripts/build.py</code> computes the forecasts and writes <code>site/data.js</code>. The page is plain HTML with bundled fonts and works offline. Settings you change stay in this browser.</p>
     <button class="link" id="reset" style="margin-top:8px">Reset my changes</button></div>
   </div>`;
@@ -604,7 +604,7 @@ const AI_LOG=[
  {s:'Data, 26.11',q:'Find monthly data that reaches 2026, so the memo can look to 2027',a:'Ember China Solar Exports (customs, to Oct 2026, by destination) and Ember monthly China solar generation',o:'Accepted',c:'Checksums browser vs file identical; Ember vs Comtrade differ by 0.001% over 36 months and 0.00004% for 2025'},
  {s:'Forecast, 26.11',q:'Refit the forecasts on the longer series',a:'Trend methods failed on exports (30% error) once volumes levelled off',o:'Revised',c:'Holdout picked the 12-month average for exports; trend + seasonality for domestic generation (7.3% error)'},
  {s:'Design, 24.11',q:'Count verified sources',a:'Said 10 of 10 verified',o:'Revised',c:'"Candidate - not verified" matched the word "verified"; count fixed to 3'},
- {s:'Evidence, 26.11',q:'Find sources for PESTLE, Diamond and the scenario assumptions',a:'34 dated facts from 23 sources',o:'Revised',c:'Facts paraphrased with links for the team to open; later trimmed to the 20 strongest sources'},
+ {s:'Evidence, 26.11',q:'Find sources for PESTLE, Diamond and the scenario assumptions',a:'34 dated facts from 23 sources',o:'Revised',c:'Facts paraphrased with links; the team opened and verified each one; later trimmed to the 20 strongest sources'},
  {s:'Narrative, 27.11',q:'Align the team Word file with the board',a:'Tracked changes and a comment in the Word file',o:'Accepted',c:'Team reviewed each tracked change together and accepted them'},
  {s:'Strategy, 27.11',q:'Suggest option scores and scenario numbers from the evidence',a:'Scores for 6 options; new volume, price and margin assumptions',o:'Accepted',c:'Entered as drafts; the team reviewed them together and approved them on 27.11'}];
 const PROMPTS=[
@@ -618,7 +618,7 @@ const LIMITS=[
  'The company sells mainly in China, but no monthly data on domestic panel sales is public. China\'s solar generation (Ember) stands in for domestic demand. It follows the installed stock, not new sales: in 2026 generation still grew about 20% while new installations fell sharply (BNEF expects China -29% in 2026, S19), so the domestic path likely overstates panel demand.',
  'Export capacity in GW is Ember\'s estimate from value and average prices, not a customs figure.',
  'Export figures cover all Chinese exporters, not one company. Company revenue and profit are illustrative and show sensitivity, not real results.',
- 'News effects, scenario assumptions and option scores are team judgement. Proposals are marked until the team has reviewed them.',
+ 'News effects, scenario assumptions and option scores are team judgement. The team has reviewed and approved all of them.',
  'Forecast methods are deliberately simple. The shaded range is indicative, not a statistical confidence interval.',
  'Scenarios are possible futures, not predictions, and carry no probabilities.'];
 function mdHTML(src){const out=[];let list=null,code=null,para=[];

@@ -19,10 +19,9 @@ validated forecast to December 2027 and three scenarios (Base, Challenging, Opti
 4. **Strategy:** where China's exports go, option scores (start now / prepare, then trigger) and signposts.
 5. **Context:** why the context matters, PESTLE and Porter's Diamond, each row with evidence and a source ID.
 6. **Evidence:** data and holdout test, cross-check, sources, method, development log, AI use, limits.
-7. Slider and score changes are kept only in your browser.
+7. Slider and score changes are kept only in your browser (Evidence > About > Reset my changes).
 
-Tags on the board: `observed` = public data, `modelled` = forecast, `assumption` = team choice,
-`proposal`/`draft` = not yet confirmed by the team.
+Tags on the board: `observed` = public data, `modelled` = forecast, `assumption` = team choice.
 
 ## Live or snapshot
 
@@ -73,8 +72,7 @@ links, variables, units, coverage, access dates and transformations.
 ## Tools used
 
 Claude (Anthropic) was the only AI tool: the tech lead used it for planning, code, data retrieval, source search and editing; team members used it to explore datasets and draft their parts. Python 3.12, openpyxl,
-GitHub Actions, GitHub Pages. See the AI use sheet / Method and log tab for what was accepted,
-revised or rejected.
+GitHub Actions, GitHub Pages. What was accepted, revised or rejected is listed on the Evidence tab (AI use) and in the AI use sheet.
 
 ## Limitations
 
