@@ -1,6 +1,6 @@
 window.BOARD = {
  "meta": {
-  "built": "2026-11-29 19:12",
+  "built": "2026-11-29 19:29",
   "demo": false,
   "snapshot": "2026-11-26",
   "horizon": 14
@@ -1350,29 +1350,29 @@ window.BOARD = {
     "Member": "Raul Joshi",
     "Role": "Tech lead",
     "Sheets / parts owned": "Dashboard, pipeline, Brief",
-    "What I did (concrete)": null,
-    "Reviewed whose work": null
+    "What I did (concrete)": "Built the dashboard and data pipeline (Python, GitHub Actions and Pages); captured the UN Comtrade and Ember data; ran the forecasts and holdout test; cross-checked Ember against Comtrade; moved the team's content into the workbook and board; fixed the user-test findings.",
+    "Reviewed whose work": "Whole team reviewed tracked changes and drafts together (27.11)"
    },
    {
-    "Member": "Member A",
-    "Role": "Data and forecast",
-    "Sheets / parts owned": "Forecast target, Sources, Data checks, Forecast",
-    "What I did (concrete)": null,
-    "Reviewed whose work": null
+    "Member": "Juho Mustonen",
+    "Role": "Case and narrative",
+    "Sheets / parts owned": "Case, management narrative, data sourcing, view design",
+    "What I did (concrete)": "Wrote the case and the management narrative; sourced and cross-checked datasets; helped design the dashboard view and keep it concise.",
+    "Reviewed whose work": "Whole team reviewed tracked changes and drafts together (27.11)"
    },
    {
-    "Member": "Member B",
-    "Role": "Frameworks and news",
-    "Sheets / parts owned": "PESTLE, Diamond, Signals",
-    "What I did (concrete)": null,
-    "Reviewed whose work": null
+    "Member": "Helmi Kojonen",
+    "Role": "Frameworks",
+    "Sheets / parts owned": "PESTLE, Porter's Diamond, their sources",
+    "What I did (concrete)": "Wrote the PESTLE and Porter's Diamond analyses and found the sources for them.",
+    "Reviewed whose work": "Whole team reviewed tracked changes and drafts together (27.11)"
    },
    {
-    "Member": "Member C",
+    "Member": "Ilmari Parviala",
     "Role": "Scenarios and strategy",
-    "Sheets / parts owned": "Uncertainties, Scenarios, Company inputs, Signposts, Options, User test",
-    "What I did (concrete)": null,
-    "Reviewed whose work": null
+    "Sheets / parts owned": "Uncertainties, Scenarios, Signposts, Options",
+    "What I did (concrete)": "Built the three scenarios from Company C's stakeholders and market scanning; tested each idea against datasets and kept the data-backed ones; assessed whether exports should be measured in kilograms or watts (watts are only estimates in public data).",
+    "Reviewed whose work": "Whole team reviewed tracked changes and drafts together (27.11)"
    }
   ]
  },
