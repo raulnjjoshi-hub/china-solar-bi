@@ -67,7 +67,7 @@ links, variables, units, coverage, access dates and transformations.
 
 ## Tools used
 
-Claude (Anthropic) for planning, code, data retrieval, source search and editing; [other LLMs used by the team]. Python 3.12, openpyxl,
+Claude (Anthropic) was the only AI tool: the tech lead used it for planning, code, data retrieval, source search and editing; team members used it to explore datasets and draft their parts. Python 3.12, openpyxl,
 GitHub Actions, GitHub Pages. See the AI use sheet / Method and log tab for what was accepted,
 revised or rejected.
 
