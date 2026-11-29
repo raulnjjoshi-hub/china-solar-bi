@@ -77,3 +77,6 @@ and screenshots so the two can be cross-referenced.
 - **Verification:** independent download recorded as Data check DC7 (OK); page re-rendered at 1440/768 px, no errors.
 - **Effect:** clearer units, sources and scenario lines; one more independent data check.
 - **Screenshots:** docs/screenshots/v4-*.
+
+## Submission (29.11.2026)
+- Team reflection (726 words, each member's own part): docs/Reflection_Group7.docx.

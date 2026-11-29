@@ -55,6 +55,13 @@ python scripts/build.py      # --demo forces synthetic placeholder data
 - **Team content:** edit `content/team.xlsx` (the team's narrative is in `docs/Business_Intelligence_final.docx`),
   push. The board rebuilds.
 
+## Other documents
+
+- `LOG.md`: development log (stages 1-5) with screenshots in `docs/screenshots/`.
+- `docs/Reflection_Group7.docx`: team reflection.
+- `docs/Business_Intelligence_final.docx`: the team's narrative (`..._tracked.docx` shows the edits made when it was aligned with the board).
+- `content/forecast_check_data.xlsx`: data the team used to re-compute the forecast errors in Excel.
+
 ## Data sources
 
 Main data (all monthly, dated snapshot, raw files in `data/raw/ember/`):
