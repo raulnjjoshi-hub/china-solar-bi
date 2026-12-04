@@ -6,7 +6,7 @@
   "source_id": "S11",
   "frequency": "Monthly",
   "file": "cn_pv_exports_kg.csv",
-  "accessed": "2026-11-26",
+  "accessed": "2026-12-04",
   "role": "series",
   "note": "Ember China Solar Exports (China customs), World, Panels + Cells, monthly"
  },
@@ -17,7 +17,7 @@
   "source_id": "S11",
   "frequency": "Monthly",
   "file": "cn_pv_exports_usd.csv",
-  "accessed": "2026-11-26",
+  "accessed": "2026-12-04",
   "role": "series",
   "note": "Ember China Solar Exports (China customs), World, Panels + Cells, monthly"
  },
@@ -28,7 +28,7 @@
   "source_id": "S11",
   "frequency": "Monthly",
   "file": "cn_pv_export_unit_value.csv",
-  "accessed": "2026-11-26",
+  "accessed": "2026-12-04",
   "role": "series",
   "note": "Ember China Solar Exports (China customs), World, Panels + Cells, monthly"
  },
@@ -39,7 +39,7 @@
   "source_id": "S11",
   "frequency": "Monthly",
   "file": "cn_pv_exports_gw.csv",
-  "accessed": "2026-11-26",
+  "accessed": "2026-12-04",
   "role": "series",
   "note": "Ember China Solar Exports (China customs), World, Panels + Cells, monthly"
  },
@@ -50,7 +50,7 @@
   "source_id": "S11",
   "frequency": "Monthly",
   "file": "cn_pv_share_eu_us.csv",
-  "accessed": "2026-11-26",
+  "accessed": "2026-12-04",
   "role": "market",
   "note": "Ember China Solar Exports (China customs), World, Panels + Cells, monthly"
  },
@@ -61,7 +61,7 @@
   "source_id": "S11",
   "frequency": "Monthly",
   "file": "cn_pv_share_emerging.csv",
-  "accessed": "2026-11-26",
+  "accessed": "2026-12-04",
   "role": "market",
   "note": "Ember China Solar Exports (China customs), World, Panels + Cells, monthly"
  },
@@ -72,7 +72,7 @@
   "source_id": "S11",
   "frequency": "Monthly",
   "file": "cn_pv_exports_eu_kt.csv",
-  "accessed": "2026-11-26",
+  "accessed": "2026-12-04",
   "role": "market",
   "note": "Ember China Solar Exports (China customs), World, Panels + Cells, monthly"
  },
@@ -83,7 +83,7 @@
   "source_id": "S6",
   "frequency": "Monthly",
   "file": "cn_solar_generation_twh.csv",
-  "accessed": "2026-11-26",
+  "accessed": "2026-12-04",
   "role": "series",
   "note": "Ember Monthly Electricity Data, China, Solar, generation (TWh)"
  }
